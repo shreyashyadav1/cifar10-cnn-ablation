@@ -1,0 +1,147 @@
+{
+  "epochs": 10,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "batch_size": 128,
+  "lr": 0.001,
+  "base_width": 16,
+  "split_seed": 2026,
+  "train_per_class": 4500,
+  "val_per_class": 500,
+  "threads": 8,
+  "device": "cpu",
+  "precision": "bf16",
+  "configs": null,
+  "device_used": "cpu",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.3.5",
+  "python_version": "3.12.14",
+  "architecture": "x86_64",
+  "cpu": "x86_64",
+  "cpu_cores_available": 9,
+  "dataset_md5": "c58f30108f718f92721af3b95e74349a",
+  "augmentation": "none",
+  "optimizer": "Adam",
+  "weight_decay": 0.0,
+  "scheduler": "none",
+  "selection": "highest validation accuracy, then lowest loss",
+  "initialization": "PyTorch default initialization for every activation",
+  "configurations": [
+    {
+      "name": "reference",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "relu"
+    },
+    {
+      "name": "no_bn_no_dropout",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": false,
+      "dropout": false,
+      "activation": "relu"
+    },
+    {
+      "name": "dropout_only",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": false,
+      "dropout": true,
+      "activation": "relu"
+    },
+    {
+      "name": "bn_and_dropout",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": true,
+      "activation": "relu"
+    },
+    {
+      "name": "conv_2",
+      "conv_layers": 2,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "relu"
+    },
+    {
+      "name": "conv_4",
+      "conv_layers": 4,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "relu"
+    },
+    {
+      "name": "pool_1",
+      "conv_layers": 3,
+      "pool_layers": 1,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "relu"
+    },
+    {
+      "name": "pool_3",
+      "conv_layers": 3,
+      "pool_layers": 3,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "relu"
+    },
+    {
+      "name": "leaky_relu",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "leaky_relu"
+    },
+    {
+      "name": "elu",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "elu"
+    },
+    {
+      "name": "tanh",
+      "conv_layers": 3,
+      "pool_layers": 2,
+      "batch_norm": true,
+      "dropout": false,
+      "activation": "tanh"
+    }
+  ],
+  "groups": {
+    "regularization": [
+      "no_bn_no_dropout",
+      "reference",
+      "dropout_only",
+      "bn_and_dropout"
+    ],
+    "convolution": [
+      "conv_2",
+      "reference",
+      "conv_4"
+    ],
+    "pooling": [
+      "pool_1",
+      "reference",
+      "pool_3"
+    ],
+    "activation": [
+      "reference",
+      "leaky_relu",
+      "elu",
+      "tanh"
+    ]
+  },
+  "source_sha256": "b4efa9b1f27f3b8bda3e492f59ce4893c0da03fa1851533552754f07b8580234"
+}

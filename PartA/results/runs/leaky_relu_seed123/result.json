@@ -1,0 +1,20 @@
+{
+  "config": {
+    "name": "leaky_relu",
+    "conv_layers": 3,
+    "pool_layers": 2,
+    "batch_norm": true,
+    "dropout": false,
+    "activation": "leaky_relu"
+  },
+  "seed": 123,
+  "best_epoch": 8,
+  "params": 24458,
+  "best_val_accuracy": 0.6416,
+  "best_val_loss": 1.006172050857544,
+  "train_eval_accuracy": 0.6633555555555556,
+  "train_eval_loss": 0.9594652792188856,
+  "generalization_gap_pp": 2.175555555555564,
+  "training_seconds": 45.83585140300056,
+  "total_run_seconds": 48.17501562699999
+}

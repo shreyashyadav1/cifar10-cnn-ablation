@@ -1,0 +1,82 @@
+[
+  {
+    "epoch": 1,
+    "train_online_loss": 1.6068686870151097,
+    "train_online_accuracy": 0.4232444444444444,
+    "val_loss": 1.399716830635071,
+    "val_accuracy": 0.4938,
+    "training_seconds": 4.577300979000029
+  },
+  {
+    "epoch": 2,
+    "train_online_loss": 1.2915629965252347,
+    "train_online_accuracy": 0.5436,
+    "val_loss": 1.3016705803871156,
+    "val_accuracy": 0.536,
+    "training_seconds": 4.675782270000127
+  },
+  {
+    "epoch": 3,
+    "train_online_loss": 1.1765863063812256,
+    "train_online_accuracy": 0.5840222222222222,
+    "val_loss": 1.2154299421310424,
+    "val_accuracy": 0.5738,
+    "training_seconds": 4.587617300000147
+  },
+  {
+    "epoch": 4,
+    "train_online_loss": 1.1132040098402236,
+    "train_online_accuracy": 0.6068444444444444,
+    "val_loss": 1.1782755054473877,
+    "val_accuracy": 0.58,
+    "training_seconds": 4.857356056000299
+  },
+  {
+    "epoch": 5,
+    "train_online_loss": 1.0650813218858506,
+    "train_online_accuracy": 0.6217777777777778,
+    "val_loss": 1.1179838332176208,
+    "val_accuracy": 0.602,
+    "training_seconds": 3.8410950100001173
+  },
+  {
+    "epoch": 6,
+    "train_online_loss": 1.0257693430900574,
+    "train_online_accuracy": 0.6378,
+    "val_loss": 1.1834325748443604,
+    "val_accuracy": 0.597,
+    "training_seconds": 4.151967342000262
+  },
+  {
+    "epoch": 7,
+    "train_online_loss": 0.9960466027471754,
+    "train_online_accuracy": 0.6482444444444444,
+    "val_loss": 1.1781114455699921,
+    "val_accuracy": 0.5844,
+    "training_seconds": 4.538999507999961
+  },
+  {
+    "epoch": 8,
+    "train_online_loss": 0.9713869835005866,
+    "train_online_accuracy": 0.6588666666666667,
+    "val_loss": 1.06301075963974,
+    "val_accuracy": 0.6264,
+    "training_seconds": 4.451048158000049
+  },
+  {
+    "epoch": 9,
+    "train_online_loss": 0.948657695833842,
+    "train_online_accuracy": 0.6640444444444444,
+    "val_loss": 1.0140834001541137,
+    "val_accuracy": 0.637,
+    "training_seconds": 4.57164329599982
+  },
+  {
+    "epoch": 10,
+    "train_online_loss": 0.9265053740289476,
+    "train_online_accuracy": 0.6742,
+    "val_loss": 1.0027554235458374,
+    "val_accuracy": 0.6418,
+    "training_seconds": 4.805021111999849
+  }
+]

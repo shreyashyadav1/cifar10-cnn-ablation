@@ -1,0 +1,20 @@
+{
+  "config": {
+    "name": "elu",
+    "conv_layers": 3,
+    "pool_layers": 2,
+    "batch_norm": true,
+    "dropout": false,
+    "activation": "elu"
+  },
+  "seed": 123,
+  "best_epoch": 10,
+  "params": 24458,
+  "best_val_accuracy": 0.6498,
+  "best_val_loss": 1.0042294892311097,
+  "train_eval_accuracy": 0.6630444444444444,
+  "train_eval_loss": 0.960517219458686,
+  "generalization_gap_pp": 1.3244444444444392,
+  "training_seconds": 64.566499475,
+  "total_run_seconds": 68.40035252799998
+}

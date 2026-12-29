@@ -1,0 +1,20 @@
+{
+  "config": {
+    "name": "tanh",
+    "conv_layers": 3,
+    "pool_layers": 2,
+    "batch_norm": true,
+    "dropout": false,
+    "activation": "tanh"
+  },
+  "seed": 2026,
+  "best_epoch": 10,
+  "params": 24458,
+  "best_val_accuracy": 0.599,
+  "best_val_loss": 1.126711698627472,
+  "train_eval_accuracy": 0.6203333333333333,
+  "train_eval_loss": 1.0639464625464545,
+  "generalization_gap_pp": 2.1333333333333315,
+  "training_seconds": 60.45199844299941,
+  "total_run_seconds": 64.11746244899996
+}

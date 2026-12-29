@@ -1,0 +1,20 @@
+{
+  "config": {
+    "name": "pool_1",
+    "conv_layers": 3,
+    "pool_layers": 1,
+    "batch_norm": true,
+    "dropout": false,
+    "activation": "relu"
+  },
+  "seed": 2026,
+  "best_epoch": 9,
+  "params": 24458,
+  "best_val_accuracy": 0.6116,
+  "best_val_loss": 1.091661764526367,
+  "train_eval_accuracy": 0.6234222222222222,
+  "train_eval_loss": 1.0635560898674858,
+  "generalization_gap_pp": 1.1822222222222178,
+  "training_seconds": 64.32525830099985,
+  "total_run_seconds": 67.74630654700013
+}
